@@ -1,8 +1,11 @@
 {
   "name": "nvoip",
-  "version": "1.2.0",
-  "description": "Relatórios e ações confirmadas na conta Nvoip",
-  "author": {"name": "Nvoip", "url": "https://www.nvoip.com.br/"},
+  "version": "1.3.0",
+  "description": "Relatórios da conta Nvoip e ações que alteram a conta: enviar mensagens, ligar, agendar, abrir chamado, publicar fluxo e widget e apagar itens",
+  "author": {
+    "name": "Nvoip",
+    "url": "https://www.nvoip.com.br/"
+  },
   "homepage": "https://www.nvoip.com.br/mcp-server/",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
